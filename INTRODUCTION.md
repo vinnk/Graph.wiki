@@ -2,6 +2,7 @@
 - contains loops
 - directed or undirected
 - weighted and unweighted graph
+- connected and dis-connected
 
 Componenets:
 - node : vertices
