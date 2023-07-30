@@ -21,6 +21,7 @@ Representation
 
 - using adjanency matrix (V x V)
 - using adjacency list  {{1,2},{2},{1,3},{1}}
+- using hashMap
 
 Terminologies
 - degree (sum of degree= 2*total_edges) (in-degree, out-degree) (sum of in-degree= total edges, sum of out-degree= total edges)
