@@ -33,3 +33,6 @@ Terminologies
 Traversals
 - DFS
 - BFS (connected, dis-connected)
+
+Spanning tree: sub-graph of connected, undirected graph that includes all the vertices. it's acyclic
+MST (minimum spanning tree): spanning tree with minimum weight
