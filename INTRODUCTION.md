@@ -31,4 +31,4 @@ Terminologies
 
 Traversals
 - DFS
-- BFS
+- BFS (connected, dis-connected)
