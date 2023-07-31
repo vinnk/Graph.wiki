@@ -1,1 +1,1 @@
-1. prim's
+1. prim's (MST: minimum spanning tree)
